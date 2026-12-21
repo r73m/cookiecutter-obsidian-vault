@@ -1,0 +1,12 @@
+{
+  "settingsPopoutWindow": false,
+  "defaultViewMode": "preview",
+  "showInlineTitle": false,
+  "showLineNumber": true,
+  "useTab": false,
+  "autoConvertHtml": false,
+  "focusNewTab": false,
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": true,
+  "promptDelete": false
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Main",
+  "__prompts__": {
+    "name": "Vault name"
+  },
+  "_copy_without_render": [
+    ".obsidian/plugins"
+  ]
+}

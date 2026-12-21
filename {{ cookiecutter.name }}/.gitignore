@@ -1,0 +1,10 @@
+.DS_Store
+
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/manifest.json
+.obsidian/plugins/*/styles.css
+
+.obsidian/workspace-mobile.json
+.obsidian/workspace.json
+
+.obsidian/workspaces.json
